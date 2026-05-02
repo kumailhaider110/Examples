@@ -1,0 +1,28 @@
+{
+  "name": "elevate-agency-website",
+  "version": "1.0.0",
+  "description": "Premium digital agency website - Modern, responsive, and professional",
+  "author": "Your Name",
+  "license": "MIT",
+  "scripts": {
+    "start": "npx http-server",
+    "serve": "npx http-server -p 8000",
+    "build": "echo 'This project requires no build step - it is ready to deploy as-is'"
+  },
+  "keywords": [
+    "website",
+    "agency",
+    "portfolio",
+    "responsive",
+    "modern",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/elevate-agency-website"
+  },
+  "homepage": "https://elevate-agency.com",
+  "devDependencies": {}
+}
